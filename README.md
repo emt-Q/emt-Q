@@ -8,6 +8,8 @@ I care about results that survive scrutiny: reproducible pipelines, paired
 comparisons with significance tests, explicit costs, and a written account of
 where each model breaks.
 
+**Achievements:** British Physics Olympiad, Gold Medal (2024) · Canadian Association of Physicists High School Prize, National Silver (2025) · WorldQuant BRAIN Challenge, Gold Level (2026)
+
 #### Selected projects
 
 **[lob-execution-lab](https://github.com/emt-Q/lob-execution-lab)**: when do
