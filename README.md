@@ -28,15 +28,7 @@ with transaction costs. Validated on synthetic data with planted signal and
 noise, plus a Yahoo Finance adapter for real prices.
 `Python` `NumPy` `pandas`
 
-**[EMT Physics](https://github.com/emt-Q/EMT-Physics)**: physics learning web
-app. Users photograph a homework problem; OCR reads it, the app matches it to
-the right PhET simulation, and an LLM tutor answers follow-up questions.
-`JavaScript` `Tesseract.js` · [live site](https://emt-q.github.io/EMT-Physics/)
-
-**[MATH 241 study platform](https://github.com/emt-Q/UIUC-Math241-Online-Study-Platform)**:
-notes for UIUC Calculus III (Stewart ch. 12–14) with full derivations and
-interactive 3D visualizations.
-`JavaScript` `MathJax` `Three.js` · [live site](https://emt-q.github.io/UIUC-Math241-Online-Study-Platform/)
+Also built: a [physics-learning web app](https://github.com/emt-Q/EMT-Physics) and a [calculus study site](https://github.com/emt-Q/UIUC-Math241-Online-Study-Platform), both in JavaScript.
 
 #### Links
 
