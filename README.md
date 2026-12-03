@@ -4,8 +4,8 @@ Computational Physics student at the University of Illinois Urbana-Champaign,
 working on quantitative research and trading: market microstructure,
 execution, and statistical testing of trading signals.
 
-I care about results that survive scrutiny: reproducible pipelines, paired
-comparisons with significance tests, explicit costs, and a written account of
+I care about the reproducible pipelines, the paired
+comparisons with significance tests, the explicit costs, and a written account of
 where each model breaks.
 
 **Achievements:** British Physics Olympiad 2024–25 Round 1, Global Gold · Canadian Association of Physicists High School Prize, National Silver (2025) · WorldQuant BRAIN Challenge, Gold Level (2026)
